@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body align="center">
+    <div align="center">
+    <img src="tg logo fan made.png" 
+    alt="TGSRTC LOGO" width="100px" height="100px" align="center">
+    <h2 align="center">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+  <h2 align="center">STUDENT BUS PASS APPLICATION</h2>
+<p align="center"><small>Note:1.TGSRTC officers has reserve right to cancel Registration, ID and Ticket at any point of <br>
+ 2.Students are requested to Upload Passport size photograph only. Otherwise, TGSRTC officers <br>
+  reserve right to cancel your registration without notice.</small></p>
+  </div><h3>
+    <fieldset>
+  <legend align="left">1. Student 10th Details</legend>
+       <label for="">1.1 SSC Board Type:*</label>
+         <select name="" id="">
+          <option value="">Select</option>
+          <option value="">SSC</option>
+          <option value="">CBSE</option>
+          <option value="">ICSE</option>
+          <option value="">ORIENTAL</option>
+          <option value="">APOS</option>
+          <Option value="">Other</Option>
+        </select>
+        <label for="">1.2 SSC Regular/supplementry:*</label>
+        <select name="" id="">
+          <option value="">Select</option>
+          <option value="">Regular</option>
+          <option value="">Supplementary</option>
+        </select>
+        <br>
+        <br>
+        <label for="">1.3 SSC Year of Pass:*</label>
+        <input type="tel" name="" id="">
+            <label for="">1.4 SSC Hall Ticket No:*</label>
+        <input type="tel" name="" id="">
+        <br>
+        <br>
+
+        <label for="">1.5 Date of Birth:*</label>
+        <input type="date" name="" id="">
+        </select>
+</fieldset>
+<fieldset>
+    <legend align="left">2.Student Details</legend>
+        <label for="">2.1 Student Name:*</label>
+        <input type="text" name="" id="">
+        <label for="">2.2 Father's Name/ Guardian's Name:*</label>
+        <input type="text" name="" id="">
+        <br>
+        <br>
+        <label for="">2.3 Date of Birth:*</label>
+        <input type="date" name="" id="">
+        <label for="">2.4 Gender:*</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+        <br>
+        <br>
+        <label for="">2.5 Aadhar Number:*</label>
+        <input type="tel" name="" id="">
+        <label for="">2.6 WhatsApp Number:*</label>
+        <input type="tel" name="" id="">
+        <br>
+        <br>
+        <label for="">2.7 is Employee Children:*</label>
+        <input type="radio" name="employee" id="yes" value="yes">
+        <label for="yes">Yes</label>
+        <input type="radio" name="employee" id="no" value="no">
+        <label for="no">No</label>
+        <label for="">2.8 Gmail :*</label>
+        <input type="email" name="" id="">
+        <br>
+        <br>
+        <label for="">2.9 Photo:*</label>
+        <input type="file" name="" id="">
+        <br>
+        <br>
+</fieldset>
+<fieldset>
+    <legend align="left">Residential Address Details:*</legend>
+    <label for="">3.1 District:*</label>
+    <select name="" id="">
+        <option value="">Hyderabad</option>
+  </select>
+  <label for="">3.2 Village:*</label>
+  <select name="" id="">
+  <option value="">Hyderabad</option>
+</select>
+<br>
+<br>
+    <label for="">3.3 Mandal:*</label>
+        <select name="" id="">
+            <option value="">Hyderabad</option>
+    </select>
+    <label for="">3.4 Address:*</label>
+    <input type="text" name="" id="">
+    <br>
+    <br>
+    <label for="">3.5 Postal Code:*</label>
+    <input type="tel" name="" id="">
+</fieldset>     
+<fieldset>
+    <legend align="left">Educational Institution Details:*</legend>
+    <label for="">4.1 Institution Name:*</label>
+    <input type="text" name="" id="">
+    <label for="">4.2 Institution Address:*</label>
+    <input type="text" name="" id="">
+    <br>
+    <br>
+    <label for="">4.3 Institution District:*</label>
+    <select name="" id="">
+        <option value="">Hyderabad</option>
+  </select>
+  <label for="">4.4 Institution Mandal:*</label>
+  <select name="" id="">
+    <option value="">Hyderabad</option>
+  </select>
+</fieldset>
+<fieldset>
+  <legend align="left">5. Mode of Payment:*</legend>
+  <label for="payment_mode">Select Payment Mode:</label>
+  <select name="payment_mode" id="payment_mode">
+    <option value="">Pay at Counter</option>
+  </select>
+    <label for="pass-delivery">Pass Delivery:</label>
+    <select name="pass_delivery" id="pass-delivery">
+    <option value="">At Counter</option>
+    </select>
+ </fieldset>
+ <fieldset>
+  <legend align="left">6. Route Details & Pass Collection:*</legend>
+  <label for="">At which Center you want to collect the pass?</label>
+  <select name="center" id="center">
+    <option value="">select</option>
+    <option value="">RTC Shapur</option>
+    <option value="">RTC Balanagar</option>
+    <option value="">RTC KPHB</option>
+    <option value="">RTC JBS</option>
+  </select>
+ </fieldset>
+ <form onsubmit="return validateCaptcha()">
+  <img src="captcha.png" alt="" width="100px" height="50px">
+  <div class="captcha-box">
+    <span id="captcha"></span>
+    <button type="button" onclick="generateCaptcha()" class="refresh">🔄</button>
+  </div>
+
+  <input type="text" id="captchaInput" placeholder="Enter CAPTCHA" required>
+  <br><br>
+  <button type="submit">Submit</button>
+</form>
+</h3>
+</html>
